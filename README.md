@@ -60,3 +60,9 @@ The pulse sensor detects heartbeat signals when a finger is placed on the sensor
 9. Conclusion
 
 This project demonstrates the use of Arduino Uno and a pulse sensor to measure heart rate and display BPM on a 16×2 LCD. It provides practical knowledge of embedded systems, sensor interfacing, and real-time data monitoring.
+
+## Arduino Source Code
+
+The complete Arduino program is available here:
+
+[View Arduino Code](heart_rate_monitor.ino)
