@@ -43,24 +43,20 @@ The Arduino-Based Heart Rate Monitoring System is an embedded systems project de
 
 The pulse sensor detects heartbeat signals when a finger is placed on the sensor. The Arduino Uno processes the signals and calculates the heart rate in Beats Per Minute (BPM). The calculated BPM value is displayed on the 16×2 LCD screen.
 
-7. Project Photos
-
-The following images show the hardware setup and working model of the project.
-
-8. Applications
+7. Applications
 
 - Basic heart rate monitoring demonstrations.
 - Embedded systems learning.
 - Educational healthcare projects.
 - Understanding pulse sensor interfacing.
 
-9. Future Improvements
+8. Future Improvements
 
 - Add Bluetooth connectivity for wireless monitoring.
 - Store heart rate readings for future reference.
 - Develop a mobile application to display heart rate readings.
 - Add alert notifications for unusual readings.
 
-10. Conclusion
+9. Conclusion
 
 This project demonstrates the use of Arduino Uno and a pulse sensor to measure heart rate and display BPM on a 16×2 LCD. It provides practical knowledge of embedded systems, sensor interfacing, and real-time data monitoring.
