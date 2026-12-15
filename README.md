@@ -66,3 +66,11 @@ This project demonstrates the use of Arduino Uno and a pulse sensor to measure h
 The complete Arduino program is available here:
 
 [View Arduino Code](heart_rate_monitor.ino)
+
+## Project Demonstration
+
+### Project Image 1
+![Arduino Noise Monitor - Project Image 1](project-image-1.jpg)
+
+### Project Image 2
+![Arduino Noise Monitor - Project Image 2](project-image-2.jpg)
