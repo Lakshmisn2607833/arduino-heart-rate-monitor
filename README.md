@@ -70,7 +70,7 @@ The complete Arduino program is available here:
 ## Project Demonstration
 
 ### Project Image 1
-![Arduino Noise Monitor - Project Image 1](project-image-1.jpg)
+![Arduino Heart Rate Monitor](WhatsApp%20Image%202026-12-15%20at%207.42.32%20PM%20%281%29.jpeg)
 
 ### Project Image 2
-![Arduino Noise Monitor - Project Image 2](project-image-2.jpg)
+![Arduino Heart Rate Monitor](WhatsApp%20Image%202026-12-15%20at%207.42.32%20PM.jpeg)
